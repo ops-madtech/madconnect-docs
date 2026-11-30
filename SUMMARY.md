@@ -82,3 +82,4 @@
 * [The Trade Desk Marketplace - Audience](the-trade-desk-marketplace-audience.md)
 * [AdQuick - Inventory Connector](adquick-inventory-connector.md)
 * [Roku - Audience Connector](roku-audience-connector.md)
+* [TikTok - Campaign Management](tiktok-campaign-management.md)
