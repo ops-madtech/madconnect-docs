@@ -83,3 +83,4 @@
 * [AdQuick - Inventory Connector](adquick-inventory-connector.md)
 * [Roku - Audience Connector](roku-audience-connector.md)
 * [TikTok - Campaign Management](tiktok-campaign-management.md)
+* [Snapchat - Campaign Management](snapchat-campaign-management.md)
