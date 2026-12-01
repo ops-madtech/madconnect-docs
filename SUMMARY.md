@@ -67,6 +67,7 @@
 * [Pinterest - Customer List Audience](pinterest-customer-list-audience.md)
 * [Outfront Inventory Availability](outfront-inventory-availability.md)
 * [SFTP (Destination)](sftp-destination.md)
+* [SFTP (Source)](sftp-source.md)
 * [Google BigQuery - Source](google-bigquery-source.md)
 * [Amazon Ads - Reporting](amazon-ads-reporting.md)
 * [Reddit Ads - Reporting](reddit-ads-reporting.md)
