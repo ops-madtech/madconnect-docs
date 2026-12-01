@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Amazon Ads - Campaign Management
 
 {% hint style="info" %}
