@@ -1,3 +1,9 @@
+---
+tags:
+  - agentic-enabled
+  - campaign-creation-trafficking
+---
+
 # Amazon DSP - Campaign Management
 
 {% hint style="info" %}

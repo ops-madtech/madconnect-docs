@@ -1,3 +1,9 @@
+---
+tags:
+  - agentic-enabled
+  - campaign-creation-trafficking
+---
+
 # DV360 - Campaign Management
 
 {% hint style="info" %}
