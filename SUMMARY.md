@@ -90,3 +90,4 @@
 * [Meta - Campaign Management](meta-campaign-management.md)
 * [Google DV360 - Campaign Management](google-dv360-campaign-management.md)
 * [Amazon Ads - Campaign Management](amazon-ads-campaign-management.md)
+* [OpenAI Ads - Reporting](openai-ads-reporting.md)
