@@ -14,6 +14,7 @@
 * [LinkedIn - Audience - DMP Segments](linkedin-audiences-dmp-segments.md)
 * [Meta - Audience - Custom Audiences](meta-facebook-ads-audience.md)
 * [Nexxen - Audience](nexxen-audiences.md)
+* [OpenAI Ads - Audience - Custom Audiences](openai-ads-audience-custom-audiences.md)
 * [Permutive - Audience](permutive-audience.md)
 * [Pinterest - Audience - Customer List](pinterest-customer-list-audience.md)
 * [Reddit - Audience](reddit-api.md)
