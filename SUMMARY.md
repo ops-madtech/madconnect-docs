@@ -70,6 +70,7 @@
 * [Amazon Ads - Campaign Management](amazon-dsp-campaign-management.md)
 * [Google CM360 - Campaign Management](cm360-campaign-management.md)
 * [Google DV360 - Campaign Management](dv360-campaign-management.md)
+* [LinkedIn - Campaign Management](linkedin-campaign-management.md)
 * [Meta - Campaign Management](meta-campaign-management.md)
 * [Snapchat - Campaign Management](snapchat-campaign-management.md)
 * [TikTok - Campaign Management](tiktok-campaign-management.md)
